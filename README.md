@@ -30,7 +30,7 @@ Shipping fast, scalable software.
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker" />
 
-  <img src="./assets/vercel.svg" width="42" height="42" alt="Vercel" title="Vercel" />
+  <img src="./assets/vercel-borderless.svg" width="42" height="42" alt="Vercel" title="Vercel" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
 
 </div>
