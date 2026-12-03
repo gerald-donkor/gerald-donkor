@@ -1,6 +1,6 @@
 ## About
 
-Shipping fast, polished, scalable products.
+Shipping fast, scalable software.
 
 ---
 
