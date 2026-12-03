@@ -18,7 +18,7 @@ Shipping fast, scalable software.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="42" height="42" alt="Laravel" title="Laravel" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS" />
 
-  <img src="./assets/motion.svg" width="42" height="42" alt="Motion" title="Motion" />
+  <img src="./assets/motion-circle.svg" width="42" height="42" alt="Motion" title="Motion" />
   <img src="https://cdn.simpleicons.org/greensock/88CE02" width="42" height="42" alt="GSAP" title="GSAP" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Figma" title="Figma" />
 
@@ -30,7 +30,7 @@ Shipping fast, scalable software.
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker" />
 
-  <img src="./assets/vercel-borderless.svg" width="42" height="42" alt="Vercel" title="Vercel" />
+  <img src="./assets/vercel-circle.svg" width="42" height="42" alt="Vercel" title="Vercel" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
 
 </div>
