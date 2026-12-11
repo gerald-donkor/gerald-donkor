@@ -16,7 +16,6 @@ Shipping fast, scalable software.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" />
   <img src="https://cdn.simpleicons.org/rust/DEA584" width="42" height="42" alt="Rust" title="Rust" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/r/r-original.svg" width="42" height="42" alt="R" title="R" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="42" height="42" alt="MongoDB" title="MongoDB" />
   <img src="https://cdn.simpleicons.org/prisma/5A67D8" width="42" height="42" alt="Prisma" title="Prisma" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase" title="Supabase" />
