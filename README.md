@@ -1,6 +1,6 @@
 ## About
 
-Shipping fast, scalable software.
+Shipping intuitive, fast, and scalable software.
 
 ---
 
